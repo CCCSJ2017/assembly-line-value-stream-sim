@@ -1,0 +1,12 @@
+{
+  "seed": 2026,
+  "demand_per_shift": 48,
+  "available_time_min": 450.0,
+  "standard_share": 0.7,
+  "export_share": 0.3,
+  "export_time_multiplier": 1.03,
+  "task_time_overrides": {
+    "T06": 2.4,
+    "T14": 2.4
+  }
+}
