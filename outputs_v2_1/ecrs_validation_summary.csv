@@ -1,0 +1,6 @@
+﻿metric,original_rpw_mean,ecrs_assumption_mean,delta,percent_change,replications,sigma,nature,interpretation
+throughput_per_shift,48.0,48.0,0.0,0.0,30,0.08,synthetic ECRS time-saving assumptions fed back into simulation,Model-implied operational change under synthetic time-saving assumptions.
+average_wip,3.2610065277185623,3.2032521583499376,-0.05775436936862466,-0.017710596062201163,30,0.08,synthetic ECRS time-saving assumptions fed back into simulation,Model-implied operational change under synthetic time-saving assumptions.
+average_lead_time_min,30.596822901201133,30.03800846253732,-0.5588144386638128,-0.01826380603202679,30,0.08,synthetic ECRS time-saving assumptions fed back into simulation,Model-implied operational change under synthetic time-saving assumptions.
+demand_service_level,1.0,1.0,0.0,0.0,30,0.08,synthetic ECRS time-saving assumptions fed back into simulation,Model-implied operational change under synthetic time-saving assumptions.
+first_pass_yield,0.9166666666666664,0.9270833333333334,0.010416666666666963,0.01136363636363669,30,0.08,synthetic ECRS time-saving assumptions fed back into simulation,Not a causal quality improvement: ECRS changes task time only; treat FPY delta as Monte Carlo path variation.

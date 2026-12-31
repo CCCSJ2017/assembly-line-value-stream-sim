@@ -1,0 +1,65 @@
+{
+  "version": "2.1.0",
+  "quick_mode": false,
+  "replications": 30,
+  "sigma": 0.08,
+  "ecrs_changed_tasks": 5,
+  "results": [
+    {
+      "metric": "throughput_per_shift",
+      "original_rpw_mean": 48.0,
+      "ecrs_assumption_mean": 48.0,
+      "delta": 0.0,
+      "percent_change": 0.0,
+      "replications": 30,
+      "sigma": 0.08,
+      "nature": "synthetic ECRS time-saving assumptions fed back into simulation",
+      "interpretation": "Model-implied operational change under synthetic time-saving assumptions."
+    },
+    {
+      "metric": "average_wip",
+      "original_rpw_mean": 3.2610065277185623,
+      "ecrs_assumption_mean": 3.2032521583499376,
+      "delta": -0.05775436936862466,
+      "percent_change": -0.017710596062201163,
+      "replications": 30,
+      "sigma": 0.08,
+      "nature": "synthetic ECRS time-saving assumptions fed back into simulation",
+      "interpretation": "Model-implied operational change under synthetic time-saving assumptions."
+    },
+    {
+      "metric": "average_lead_time_min",
+      "original_rpw_mean": 30.596822901201133,
+      "ecrs_assumption_mean": 30.03800846253732,
+      "delta": -0.5588144386638128,
+      "percent_change": -0.01826380603202679,
+      "replications": 30,
+      "sigma": 0.08,
+      "nature": "synthetic ECRS time-saving assumptions fed back into simulation",
+      "interpretation": "Model-implied operational change under synthetic time-saving assumptions."
+    },
+    {
+      "metric": "demand_service_level",
+      "original_rpw_mean": 1.0,
+      "ecrs_assumption_mean": 1.0,
+      "delta": 0.0,
+      "percent_change": 0.0,
+      "replications": 30,
+      "sigma": 0.08,
+      "nature": "synthetic ECRS time-saving assumptions fed back into simulation",
+      "interpretation": "Model-implied operational change under synthetic time-saving assumptions."
+    },
+    {
+      "metric": "first_pass_yield",
+      "original_rpw_mean": 0.9166666666666664,
+      "ecrs_assumption_mean": 0.9270833333333334,
+      "delta": 0.010416666666666963,
+      "percent_change": 0.01136363636363669,
+      "replications": 30,
+      "sigma": 0.08,
+      "nature": "synthetic ECRS time-saving assumptions fed back into simulation",
+      "interpretation": "Not a causal quality improvement: ECRS changes task time only; treat FPY delta as Monte Carlo path variation."
+    }
+  ],
+  "note": "ECRS improvements are simulation hypotheses, not measured shop-floor savings."
+}

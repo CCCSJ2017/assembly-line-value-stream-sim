@@ -1,0 +1,3 @@
+variant_id,variant_name,share,time_multiplier
+STD,Standard actuator,0.7,1.0
+EXP,Export actuator,0.3,1.03

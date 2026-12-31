@@ -1,0 +1,59 @@
+{
+  "seed": 2026,
+  "scenario": "Mixed-model actuator assembly line with ECRS time assumptions",
+  "product": "Actuator",
+  "variants": [
+    {
+      "variant_id": "STD",
+      "name": "Standard actuator",
+      "share": 0.7,
+      "time_multiplier": 1.0
+    },
+    {
+      "variant_id": "EXP",
+      "name": "Export actuator",
+      "share": 0.3,
+      "time_multiplier": 1.03
+    }
+  ],
+  "demand_per_shift": 48,
+  "available_time_min": 450.0,
+  "takt_time_min": 9.375,
+  "baseline_station_count": 6,
+  "improved_station_count": 4,
+  "robust_station_count": 5,
+  "work_content_station_lower_bound": 4,
+  "lower_bound_reached": true,
+  "replications": 30,
+  "warmup_shifts": 1,
+  "analysis_window": {
+    "start_min": 450.0,
+    "end_min": 900.0,
+    "throughput_definition": "all jobs completed in output window",
+    "lead_time_cohort": "jobs released in analysis input window"
+  },
+  "confidence_interval_method": "percentile bootstrap",
+  "parameters": {
+    "process_variability": 0.08,
+    "rework_probability": 0.004,
+    "buffer_capacity": 2,
+    "max_rework_attempts": 1
+  },
+  "economic_assumptions": {
+    "operator_cost_per_hour": 35.0,
+    "shifts_per_year": 250
+  },
+  "package_versions": {
+    "python": "3.11.6",
+    "numpy": "2.3.5",
+    "pandas": "3.0.0",
+    "matplotlib": "3.11.2"
+  },
+  "validation": {
+    "baseline": [
+      "Station 2 exceeds cycle time by 1.742 min"
+    ],
+    "improved": [],
+    "robust": []
+  }
+}

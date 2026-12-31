@@ -8,6 +8,7 @@ not claimed to be measured records from a real factory.
 from __future__ import annotations
 
 import math
+from dataclasses import replace
 from pathlib import Path
 
 import matplotlib
@@ -218,6 +219,107 @@ def smed_improvement_table() -> pd.DataFrame:
         "合计", "", "", "", "", before_total, after_total, before_total - after_total
     ]
     return frame
+
+
+def apply_ecrs_time_savings(
+    scenario: Scenario,
+    ecrs_actions: pd.DataFrame,
+) -> tuple[Scenario, pd.DataFrame]:
+    """Apply ECRS hypothesis savings to task times for simulation validation.
+
+    The savings are explicit improvement assumptions, not measured results.
+    Returning a modified scenario lets the simulator test whether those
+    assumptions improve WIP, lead time and service under variability.
+    """
+
+    savings = {
+        str(row.task_id): float(row.estimated_time_saving_rate)
+        for row in ecrs_actions.itertuples()
+    }
+    changed_rows: list[dict[str, object]] = []
+    new_tasks = []
+    for task in scenario.tasks:
+        rate = savings.get(task.task_id, 0.0)
+        old_time = float(task.time_min)
+        new_time = max(0.1, old_time * (1.0 - rate))
+        new_tasks.append(replace(task, time_min=new_time))
+        if rate > 0:
+            changed_rows.append(
+                {
+                    "task_id": task.task_id,
+                    "original_time_min": round(old_time, 4),
+                    "assumed_saving_rate": rate,
+                    "simulation_time_min": round(new_time, 4),
+                    "status": "simulation_hypothesis_not_shop_floor_result",
+                }
+            )
+    updated = replace(
+        scenario,
+        tasks=tuple(new_tasks),
+        name=f"{scenario.name} with ECRS time assumptions",
+    )
+    return updated, pd.DataFrame(changed_rows)
+
+
+def layout_coordinate_table(station_count: int, pitch_m: float = 2.0) -> pd.DataFrame:
+    """Return a simple one-dimensional aisle-side layout coordinate template."""
+
+    return pd.DataFrame(
+        [
+            {
+                "station": index + 1,
+                "x_m": index * pitch_m,
+                "y_m": 0.0,
+                "aisle_side": "main_flow",
+                "coordinate_source": "synthetic_linear_layout_template",
+            }
+            for index in range(station_count)
+        ]
+    )
+
+
+def standard_work_load_table(
+    scenario: Scenario,
+    standard_times: pd.DataFrame,
+) -> pd.DataFrame:
+    """Aggregate standard time by RPW station for a standard-work balance sheet."""
+
+    stations = balance_by_rpw(scenario)
+    std_by_task = dict(
+        zip(standard_times["task_id"].astype(str), standard_times["standard_time_min"])
+    )
+    takt = scenario.available_time_min / max(scenario.demand_per_shift, 1)
+    rows = []
+    for index, station in enumerate(stations, start=1):
+        standard_time = sum(float(std_by_task.get(task_id, 0.0)) for task_id in station.task_ids)
+        rows.append(
+            {
+                "station": index,
+                "tasks": ";".join(station.task_ids),
+                "task_count": len(station.task_ids),
+                "standard_work_min": round(standard_time, 4),
+                "takt_time_min": round(takt, 4),
+                "utilization_vs_takt": round(standard_time / takt, 4),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+def time_study_template() -> pd.DataFrame:
+    """Return an import template for real time-study observations."""
+
+    return pd.DataFrame(
+        columns=[
+            "task_id",
+            "observation_id",
+            "observed_time_min",
+            "rating_factor",
+            "allowance_rate",
+            "operator_id",
+            "date",
+            "shift",
+        ]
+    )
 
 
 def write_v2_outputs(scenario: Scenario, output_dir: Path) -> dict[str, pd.DataFrame]:

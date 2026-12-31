@@ -1,0 +1,5 @@
+﻿station,x_m,y_m,aisle_side,coordinate_source
+1,0.0,0.0,main_flow,synthetic_linear_layout_template
+2,2.0,0.0,main_flow,synthetic_linear_layout_template
+3,4.0,0.0,main_flow,synthetic_linear_layout_template
+4,6.0,0.0,main_flow,synthetic_linear_layout_template

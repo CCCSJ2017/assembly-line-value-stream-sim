@@ -6,6 +6,8 @@ The scenario remains synthetic. The project demonstrates a method and an analysi
 
 > **v2.0.0 update:** adds standard-time measurement, ECRS action table, layout/material-flow analysis, Kanban and SMED calculations, and 30-replication robustness runs. See [`V2_UPGRADE.md`](V2_UPGRADE.md) for commands, outputs, metric caveats, and interview-ready summary.
 
+> **v2.1.0 update:** closes the IE improvement loop by feeding ECRS time-saving assumptions back into simulation, adding standard-work load, layout coordinate and time-study import tables, and CI quick validation. See [`V2_1_UPGRADE.md`](V2_1_UPGRADE.md).
+
 ## What the project answers
 
 - What is the customer takt time?

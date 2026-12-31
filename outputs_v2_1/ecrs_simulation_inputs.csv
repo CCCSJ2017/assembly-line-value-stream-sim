@@ -1,0 +1,6 @@
+﻿task_id,original_time_min,assumed_saving_rate,simulation_time_min,status
+T03,2.2,0.05,2.09,simulation_hypothesis_not_shop_floor_result
+T06,2.4,0.06,2.256,simulation_hypothesis_not_shop_floor_result
+T08,2.1,0.03,2.037,simulation_hypothesis_not_shop_floor_result
+T13,2.0,0.04,1.92,simulation_hypothesis_not_shop_floor_result
+T14,2.4,0.04,2.304,simulation_hypothesis_not_shop_floor_result

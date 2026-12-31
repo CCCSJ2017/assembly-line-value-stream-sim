@@ -1,0 +1,21 @@
+task_id,task_name,time_min,worst_case_time_min,predecessors,value_added,family
+T01,Kit components,0.8,0.8240000000000001,,False,material
+T02,Prepare housing,1.4,1.442,T01,True,housing
+T03,Install bearing,2.09,2.1527,T02,True,mechanical
+T04,Install shaft,1.8,1.854,T03,True,mechanical
+T05,Fit sensor bracket,1.2,1.236,T02,True,mechanical
+T06,Connect wiring harness,2.256,2.32368,T05,True,electrical
+T07,Install motor mount,1.7,1.751,T02,True,mechanical
+T08,Mount gearbox,2.037,2.09811,"T03,T07",True,mechanical
+T09,Install controller,1.8,1.854,"T06,T08",True,electrical
+T10,Route cables,1.6,1.6480000000000001,T09,True,electrical
+T11,Torque fasteners,1.3,1.3390000000000002,"T04,T10",True,mechanical
+T12,Assemble cover,1.5,1.545,T11,True,mechanical
+T13,Flash firmware,1.92,1.9776,T09,False,test
+T14,Functional test,2.304,2.3731199999999997,"T12,T13",True,test
+T15,Leak test,1.4,1.442,T14,True,test
+T16,Apply traceability label,0.7,0.721,T15,False,traceability
+T17,Final visual inspection,1.0,1.03,T16,True,quality
+T18,Pack accessories,1.1,1.1330000000000002,T17,False,packaging
+T19,Carton pack,1.2,1.236,T18,False,packaging
+T20,Dispatch scan,0.5,0.515,T19,False,logistics
