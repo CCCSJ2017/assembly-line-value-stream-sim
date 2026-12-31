@@ -1,0 +1,3 @@
+layout,station_count,max_station_load_min,load_std_min,load_variance_min2
+RPW raw,4,9.373,1.1931450823349186,1.4235951874999997
+DP partition,4,8.549000000000003,0.7720707140540976,0.5960931875000041

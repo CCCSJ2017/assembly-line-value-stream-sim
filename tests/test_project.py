@@ -46,7 +46,7 @@ def test_scenario_and_takt_time() -> None:
     assert len(scenario.tasks) == 20
     assert scenario.name == "Mixed-model actuator assembly line"
     assert round(scenario.takt_time_min, 3) == 9.375
-    assert scenario.total_time_min == 30.1
+    assert scenario.total_time_min == pytest.approx(30.1, abs=1e-9)
     assert {variant.variant_id for variant in scenario.variants} == {"STD", "EXP"}
     assert scenario.worst_case_total_time_min > scenario.total_time_min
 

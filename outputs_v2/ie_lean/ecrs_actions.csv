@@ -1,0 +1,6 @@
+﻿action_id,task_id,task_name,ecrs_type,problem,improvement_action,estimated_time_saving_rate,estimated_time_saving_min,validation_method,status,data_source
+ECRS-01,T14,Functional test,Rearrange,Functional test标准工时较高，存在动作浪费和相邻工位协同损失,将相邻工序的工具、物料和扫码动作合并到同一工位布局,0.04,0.1057,现场测时、线平衡复算、试点班次WIP/周期对比,hypothesis_needs_shop_floor_validation,self-built synthetic improvement assumption
+ECRS-02,T06,Connect wiring harness,Simplify,Connect wiring harness标准工时较高，存在动作浪费和相邻工位协同损失,用定位工装和标准作业票减少找正、等待和重复确认,0.06,0.1567,现场测时、线平衡复算、试点班次WIP/周期对比,hypothesis_needs_shop_floor_validation,self-built synthetic improvement assumption
+ECRS-03,T03,Install bearing,Combine,Install bearing标准工时较高，存在动作浪费和相邻工位协同损失,合并相邻工位的重复装夹/检查动作并平衡节拍,0.05,0.1233,现场测时、线平衡复算、试点班次WIP/周期对比,hypothesis_needs_shop_floor_validation,self-built synthetic improvement assumption
+ECRS-04,T08,Mount gearbox,Eliminate,Mount gearbox标准工时较高，存在动作浪费和相邻工位协同损失,取消非增值搬运、重复录入和不必要的等待确认,0.03,0.0696,现场测时、线平衡复算、试点班次WIP/周期对比,hypothesis_needs_shop_floor_validation,self-built synthetic improvement assumption
+ECRS-05,T13,Flash firmware,Rearrange,Flash firmware标准工时较高，存在动作浪费和相邻工位协同损失,按物料流动顺序重排工位并缩短交叉物流路径,0.04,0.0888,现场测时、线平衡复算、试点班次WIP/周期对比,hypothesis_needs_shop_floor_validation,self-built synthetic improvement assumption

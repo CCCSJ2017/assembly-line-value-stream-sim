@@ -1,0 +1,2 @@
+﻿demand_per_shift,available_time_min,demand_rate_per_min,lead_time_min,container_capacity,safety_factor,required_kanban_count,data_source
+48,450.0,0.10667,45.0,12,0.2,1,illustrative pull-system assumption

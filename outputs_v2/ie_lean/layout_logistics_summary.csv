@@ -1,0 +1,3 @@
+﻿layout,transport_links,cross_station_links,total_distance_m,station_count
+baseline,23,10,22.0,6
+rpw_improved,23,7,16.0,4

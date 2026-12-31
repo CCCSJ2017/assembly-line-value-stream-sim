@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "data_nature": "self-built synthetic scenario and assumptions",
+  "modules": [
+    "standard_time_study",
+    "ecrs_actions",
+    "layout_logistics",
+    "kanban_pull",
+    "smed_changeover",
+    "thirty_replication_robustness"
+  ],
+  "time_study_tasks": 20,
+  "ecrs_actions": 5,
+  "layout_distance": [
+    {
+      "layout": "baseline",
+      "transport_links": 23,
+      "cross_station_links": 10,
+      "total_distance_m": 22.0,
+      "station_count": 6
+    },
+    {
+      "layout": "rpw_improved",
+      "transport_links": 23,
+      "cross_station_links": 7,
+      "total_distance_m": 16.0,
+      "station_count": 4
+    }
+  ],
+  "kanban": {
+    "demand_per_shift": 48,
+    "available_time_min": 450.0,
+    "demand_rate_per_min": 0.10667,
+    "lead_time_min": 45.0,
+    "container_capacity": 12,
+    "safety_factor": 0.2,
+    "required_kanban_count": 1,
+    "data_source": "illustrative pull-system assumption"
+  },
+  "smed_total_saving_min": 24.0
+}

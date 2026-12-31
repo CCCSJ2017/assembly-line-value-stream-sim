@@ -4,6 +4,8 @@ This repository is a reproducible industrial-engineering portfolio project for a
 
 The scenario remains synthetic. The project demonstrates a method and an analysis workflow. It does not represent a measured factory improvement.
 
+> **v2.0.0 update:** adds standard-time measurement, ECRS action table, layout/material-flow analysis, Kanban and SMED calculations, and 30-replication robustness runs. See [`V2_UPGRADE.md`](V2_UPGRADE.md) for commands, outputs, metric caveats, and interview-ready summary.
+
 ## What the project answers
 
 - What is the customer takt time?

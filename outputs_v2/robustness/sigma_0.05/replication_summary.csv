@@ -1,0 +1,157 @@
+layout,metric,replications,mean,std,ci95_low,ci95_high,ci_method
+Baseline,analysis_completed_jobs,30,48.0,0.0,48.0,48.0,percentile bootstrap
+Baseline,analysis_end_min,30,900.0,0.0,900.0,900.0,percentile bootstrap
+Baseline,analysis_job_count,30,48.0,0.0,48.0,48.0,percentile bootstrap
+Baseline,analysis_start_min,30,450.0,0.0,450.0,450.0,percentile bootstrap
+Baseline,average_lead_time_by_shift_min,30,130.83148278686036,2.1212862091153406,130.08162952043546,131.56230068157726,percentile bootstrap
+Baseline,average_lead_time_min,30,154.23474858549423,2.9070527137008972,153.2085927322065,155.21957192990965,percentile bootstrap
+Baseline,average_processing_time_by_shift_min,30,30.423589763646355,0.09590687609728533,30.39079115065591,30.45623969918762,percentile bootstrap
+Baseline,average_processing_time_min,30,30.466146890858564,0.07871143226491087,30.439996038029534,30.494270953899203,percentile bootstrap
+Baseline,average_wait_time_by_shift_min,30,100.407893023214,2.071468646238288,99.67830586860386,101.12822177759682,percentile bootstrap
+Baseline,average_wait_time_min,30,123.76860169463568,2.884242668630295,122.74352590010638,124.74309800885851,percentile bootstrap
+Baseline,average_wip,30,13.95120278729207,0.22493688050044444,13.871652313279638,14.031462903986345,percentile bootstrap
+Baseline,average_wip_over_horizon,30,9.890244459185437,0.1519846759880881,9.837431989984088,9.943561766290218,percentile bootstrap
+Baseline,completed_by_shift,30,40.733333333333334,0.44977644510880366,40.56666666666667,40.9,percentile bootstrap
+Baseline,completed_jobs,30,96.0,0.0,96.0,96.0,percentile bootstrap
+Baseline,demand_met,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Baseline,demand_service_level,30,0.8486111111111112,0.009370342606433374,0.8451388888888889,0.8520833333333334,percentile bootstrap
+Baseline,demand_shortfall,30,7.266666666666667,0.44977644510880366,7.1,7.433333333333334,percentile bootstrap
+Baseline,effective_throughput_per_shift,30,40.733333333333334,0.44977644510880366,40.56666666666667,40.9,percentile bootstrap
+Baseline,event_count,30,2022.8666666666666,2.6487906587767536,2021.9,2023.8,percentile bootstrap
+Baseline,first_pass_yield,30,0.932638888888889,0.03446504374148061,0.920138888888889,0.9444444444444445,percentile bootstrap
+Baseline,first_pass_yield_by_shift,30,0.9270325203252033,0.04329618713039863,0.9116417682926828,0.9418907520325203,percentile bootstrap
+Baseline,horizon_min,30,1088.0450645961334,3.798437875582324,1086.6897537178156,1089.3931274650288,percentile bootstrap
+Baseline,observed_flow_efficiency,30,0.1975956751314576,0.0035833768280261738,0.19637017095807688,0.19886032750223043,percentile bootstrap
+Baseline,observed_flow_efficiency_by_shift,30,0.23259275251331818,0.003403713327372179,0.23139333223747727,0.23379052726650104,percentile bootstrap
+Baseline,overproduction,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Baseline,p95_lead_time_by_shift_min,30,160.59438868117527,2.830252578664235,159.60262925349218,161.55290179709147,percentile bootstrap
+Baseline,p95_lead_time_min,30,192.76924092675156,3.7804228755599785,191.41992879033975,194.06673657799396,percentile bootstrap
+Baseline,released_jobs,30,96.0,0.0,96.0,96.0,percentile bootstrap
+Baseline,rework_events,30,6.866666666666666,2.6487906587767536,5.9,7.8,percentile bootstrap
+Baseline,station_1_blocked_time_min,30,270.9103967930717,2.1739630825406753,270.13324766565734,271.66860598121565,percentile bootstrap
+Baseline,station_1_queue_max,30,12.6,0.4982728791224398,12.4,12.766666666666667,percentile bootstrap
+Baseline,station_1_utilization,30,0.3979768960153962,0.004831029072312612,0.3962919867084096,0.399703894076317,percentile bootstrap
+Baseline,station_1_utilization_over_horizon,30,0.3927060044852855,0.002782259961095445,0.39169069543910834,0.3937094695238895,percentile bootstrap
+Baseline,station_2_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Baseline,station_2_queue_max,30,2.0,0.0,2.0,2.0,percentile bootstrap
+Baseline,station_2_utilization,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Baseline,station_2_utilization_over_horizon,30,0.9819881680301535,0.0003251785737494814,0.9818712564098984,0.9821011901867025,percentile bootstrap
+Baseline,station_3_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Baseline,station_3_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Baseline,station_3_utilization,30,0.2632615964939905,0.003358523136941048,0.2620664852224749,0.264461231527099,percentile bootstrap
+Baseline,station_3_utilization_over_horizon,30,0.259141224134542,0.0018638058923766845,0.2584826984102064,0.25982031855809556,percentile bootstrap
+Baseline,station_4_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Baseline,station_4_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Baseline,station_4_utilization,30,0.540101578699939,0.005277947700496843,0.5382427183314499,0.5418736705493721,percentile bootstrap
+Baseline,station_4_utilization_over_horizon,30,0.5277781042303467,0.0030480249033652835,0.5267191128284513,0.528800263201626,percentile bootstrap
+Baseline,station_5_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Baseline,station_5_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Baseline,station_5_utilization,30,0.28090730062648583,0.0034745348308123374,0.27970306481825363,0.28203894342776425,percentile bootstrap
+Baseline,station_5_utilization_over_horizon,30,0.2769408661161577,0.001203209700871052,0.27652209293172725,0.27740457757198905,percentile bootstrap
+Baseline,station_6_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Baseline,station_6_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Baseline,station_6_utilization,30,0.2543132033490473,0.002851187563431176,0.25331703934088373,0.255293029497178,percentile bootstrap
+Baseline,station_6_utilization_over_horizon,30,0.24971888953275959,0.0013105312529326505,0.24927039065482626,0.2501909218846859,percentile bootstrap
+Baseline,throughput_per_shift,30,40.733333333333334,0.44977644510880366,40.56666666666667,40.9,percentile bootstrap
+Baseline,total_blocked_time_min,30,270.9103967930717,2.1739630825406753,270.13324766565734,271.66860598121565,percentile bootstrap
+Baseline,warmup_shifts,30,1.0,0.0,1.0,1.0,percentile bootstrap
+RPW improved,analysis_completed_jobs,30,48.0,0.0,48.0,48.0,percentile bootstrap
+RPW improved,analysis_end_min,30,900.0,0.0,900.0,900.0,percentile bootstrap
+RPW improved,analysis_job_count,30,48.0,0.0,48.0,48.0,percentile bootstrap
+RPW improved,analysis_start_min,30,450.0,0.0,450.0,450.0,percentile bootstrap
+RPW improved,average_lead_time_by_shift_min,30,30.545124264522634,0.1201275566826982,30.503777516169055,30.5861891076323,percentile bootstrap
+RPW improved,average_lead_time_min,30,30.56270279300603,0.1352344879279697,30.516642034323514,30.61047646466626,percentile bootstrap
+RPW improved,average_processing_time_by_shift_min,30,30.470718994681572,0.08212654589651891,30.442361934864657,30.500944942596835,percentile bootstrap
+RPW improved,average_processing_time_min,30,30.481520281653534,0.09153133270014145,30.449483684030984,30.515027451694078,percentile bootstrap
+RPW improved,average_wait_time_by_shift_min,30,0.07440526984110937,0.05426050362168249,0.057051806108873684,0.09377803607421474,percentile bootstrap
+RPW improved,average_wait_time_min,30,0.08118251135253776,0.056168482865057635,0.06386619509420362,0.10142236190379358,percentile bootstrap
+RPW improved,average_wip,30,3.258146588215747,0.012813606046154112,3.253736268391365,3.262526838147445,percentile bootstrap
+RPW improved,average_wip_over_horizon,30,3.182946797660227,0.010061741197011309,3.1794765435166807,3.1866452960056124,percentile bootstrap
+RPW improved,completed_by_shift,30,48.0,0.0,48.0,48.0,percentile bootstrap
+RPW improved,completed_jobs,30,96.0,0.0,96.0,96.0,percentile bootstrap
+RPW improved,demand_met,30,1.0,0.0,1.0,1.0,percentile bootstrap
+RPW improved,demand_service_level,30,1.0,0.0,1.0,1.0,percentile bootstrap
+RPW improved,demand_shortfall,30,0.0,0.0,0.0,0.0,percentile bootstrap
+RPW improved,effective_throughput_per_shift,30,48.0,0.0,48.0,48.0,percentile bootstrap
+RPW improved,event_count,30,2023.9333333333334,3.713287727489811,2022.5333333333333,2025.3,percentile bootstrap
+RPW improved,first_pass_yield,30,0.9256944444444446,0.048838071703999605,0.9076388888888889,0.9430555555555556,percentile bootstrap
+RPW improved,first_pass_yield_by_shift,30,0.9291666666666667,0.044649014353719166,0.9124826388888889,0.945138888888889,percentile bootstrap
+RPW improved,horizon_min,30,922.1880316700447,0.9057384384991649,921.8957612408254,922.5326421761448,percentile bootstrap
+RPW improved,observed_flow_efficiency,30,0.9973504264256859,0.0018197183951566482,0.9966981948239053,0.997911943397858,percentile bootstrap
+RPW improved,observed_flow_efficiency_by_shift,30,0.9975695334230177,0.0017593113441436016,0.9969415565232603,0.9981324561401451,percentile bootstrap
+RPW improved,overproduction,30,0.0,0.0,0.0,0.0,percentile bootstrap
+RPW improved,p95_lead_time_by_shift_min,30,31.88754814502056,0.507296254434585,31.729774423023226,32.08208191498922,percentile bootstrap
+RPW improved,p95_lead_time_min,30,31.95165174786636,0.544068215834033,31.783071409142657,32.154958774847756,percentile bootstrap
+RPW improved,released_jobs,30,96.0,0.0,96.0,96.0,percentile bootstrap
+RPW improved,rework_events,30,7.933333333333334,3.71328772748981,6.533333333333333,9.3,percentile bootstrap
+RPW improved,station_1_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+RPW improved,station_1_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+RPW improved,station_1_utilization,30,0.7882740271154179,0.004254446166068495,0.7867254882560101,0.7897412011051993,percentile bootstrap
+RPW improved,station_1_utilization_over_horizon,30,0.7690103622808724,0.0026107781151889866,0.7681285255426731,0.7699697631839432,percentile bootstrap
+RPW improved,station_2_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+RPW improved,station_2_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+RPW improved,station_2_utilization,30,0.874030014317085,0.005034273005109204,0.8722368452557779,0.8758007742936962,percentile bootstrap
+RPW improved,station_2_utilization_over_horizon,30,0.8543651150777182,0.0037094795089493513,0.8531063096050183,0.8556698979275055,percentile bootstrap
+RPW improved,station_3_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+RPW improved,station_3_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+RPW improved,station_3_utilization,30,0.6916926356066021,0.005270988785656554,0.6898075181430452,0.6936122610901567,percentile bootstrap
+RPW improved,station_3_utilization_over_horizon,30,0.6760252203316591,0.0032039485272551136,0.6749094682225173,0.6772409544448306,percentile bootstrap
+RPW improved,station_4_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+RPW improved,station_4_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+RPW improved,station_4_utilization,30,0.8956496839994345,0.00451436518116735,0.894002189599278,0.8972452288375705,percentile bootstrap
+RPW improved,station_4_utilization_over_horizon,30,0.8751146549115512,0.002721048677189392,0.8741611879130103,0.8760765689666827,percentile bootstrap
+RPW improved,throughput_per_shift,30,48.0,0.0,48.0,48.0,percentile bootstrap
+RPW improved,total_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+RPW improved,warmup_shifts,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Robust extra station,analysis_completed_jobs,30,48.0,0.0,48.0,48.0,percentile bootstrap
+Robust extra station,analysis_end_min,30,900.0,0.0,900.0,900.0,percentile bootstrap
+Robust extra station,analysis_job_count,30,48.0,0.0,48.0,48.0,percentile bootstrap
+Robust extra station,analysis_start_min,30,450.0,0.0,450.0,450.0,percentile bootstrap
+Robust extra station,average_lead_time_by_shift_min,30,30.476560736286,0.0873920057363885,30.446569051438246,30.505783908079493,percentile bootstrap
+Robust extra station,average_lead_time_min,30,30.48269504718247,0.08809554827173059,30.4522461360072,30.51331043494727,percentile bootstrap
+Robust extra station,average_processing_time_by_shift_min,30,30.47316623692525,0.08412079496113489,30.443665761566486,30.502286965523417,percentile bootstrap
+Robust extra station,average_processing_time_min,30,30.479212813998974,0.08501698941146878,30.449821479757286,30.50885667059915,percentile bootstrap
+Robust extra station,average_wait_time_by_shift_min,30,0.0033944993608072157,0.010092518794365572,0.0005806145537979947,0.007266225113185673,percentile bootstrap
+Robust extra station,average_wait_time_min,30,0.0034822331835501086,0.010073414948625889,0.0006217969046750682,0.007301600665139656,percentile bootstrap
+Robust extra station,average_wip,30,3.250833145203842,0.009321813945215123,3.2476340321534143,3.253950283528479,percentile bootstrap
+Robust extra station,average_wip_over_horizon,30,3.176457288966999,0.006634242718747336,3.1739899351837337,3.1788557026116373,percentile bootstrap
+Robust extra station,completed_by_shift,30,48.0,0.0,48.0,48.0,percentile bootstrap
+Robust extra station,completed_jobs,30,96.0,0.0,96.0,96.0,percentile bootstrap
+Robust extra station,demand_met,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Robust extra station,demand_service_level,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Robust extra station,demand_shortfall,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Robust extra station,effective_throughput_per_shift,30,48.0,0.0,48.0,48.0,percentile bootstrap
+Robust extra station,event_count,30,2023.8666666666666,3.3603502827813205,2022.5991666666666,2025.0666666666666,percentile bootstrap
+Robust extra station,first_pass_yield,30,0.9229166666666667,0.04898087338803184,0.9055555555555554,0.9395833333333334,percentile bootstrap
+Robust extra station,first_pass_yield_by_shift,30,0.9270833333333334,0.04569270484291852,0.9110937499999999,0.9430555555555554,percentile bootstrap
+Robust extra station,horizon_min,30,921.6107780918275,0.5432600036360269,921.4286412278086,921.8030782769155,percentile bootstrap
+Robust extra station,observed_flow_efficiency,30,0.999886092388415,0.0003293061638578922,0.9997612917197831,0.9999796297566768,percentile bootstrap
+Robust extra station,observed_flow_efficiency_by_shift,30,0.9998889629424513,0.0003300692705457028,0.9997622842978995,0.999980938227311,percentile bootstrap
+Robust extra station,overproduction,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Robust extra station,p95_lead_time_by_shift_min,30,31.657543581214327,0.3557192957000863,31.535561131875546,31.78225286365879,percentile bootstrap
+Robust extra station,p95_lead_time_min,30,31.68977449233461,0.3484048439223162,31.571946193247154,31.816097845885277,percentile bootstrap
+Robust extra station,released_jobs,30,96.0,0.0,96.0,96.0,percentile bootstrap
+Robust extra station,rework_events,30,7.866666666666666,3.3603502827813205,6.599166666666666,9.066666666666666,percentile bootstrap
+Robust extra station,station_1_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Robust extra station,station_1_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Robust extra station,station_1_utilization,30,0.6577774367017102,0.0036248297622239276,0.656520763806246,0.6590892893945485,percentile bootstrap
+Robust extra station,station_1_utilization_over_horizon,30,0.6426061072828494,0.00251294972333059,0.6417451994782822,0.6435231700936602,percentile bootstrap
+Robust extra station,station_2_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Robust extra station,station_2_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Robust extra station,station_2_utilization,30,0.5847106582249799,0.0032543342238038698,0.583540092630926,0.585784730621609,percentile bootstrap
+Robust extra station,station_2_utilization_over_horizon,30,0.5714035506272737,0.0028558146406095467,0.5704312674177625,0.572440161120638,percentile bootstrap
+Robust extra station,station_3_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Robust extra station,station_3_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Robust extra station,station_3_utilization,30,0.7337296343596156,0.004247912484291234,0.7322262256708552,0.7352469879672486,percentile bootstrap
+Robust extra station,station_3_utilization_over_horizon,30,0.7170251341193487,0.002698371386426292,0.7160525138288337,0.7179499802882026,percentile bootstrap
+Robust extra station,station_4_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Robust extra station,station_4_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Robust extra station,station_4_utilization,30,0.6369786063807993,0.0039058200352873745,0.635594462267765,0.6382622008634493,percentile bootstrap
+Robust extra station,station_4_utilization_over_horizon,30,0.6223646192943478,0.002372827141613011,0.6215172838719215,0.6231633008171084,percentile bootstrap
+Robust extra station,station_5_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Robust extra station,station_5_queue_max,30,1.0,0.0,1.0,1.0,percentile bootstrap
+Robust extra station,station_5_utilization,30,0.6372747296049217,0.004140216244249908,0.6357955822583212,0.638766671561539,percentile bootstrap
+Robust extra station,station_5_utilization_over_horizon,30,0.6228110330335873,0.0024591610809001833,0.6219807165544988,0.6237052333059568,percentile bootstrap
+Robust extra station,throughput_per_shift,30,48.0,0.0,48.0,48.0,percentile bootstrap
+Robust extra station,total_blocked_time_min,30,0.0,0.0,0.0,0.0,percentile bootstrap
+Robust extra station,warmup_shifts,30,1.0,0.0,1.0,1.0,percentile bootstrap
