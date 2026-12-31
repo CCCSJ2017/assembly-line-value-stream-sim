@@ -1,0 +1,22 @@
+{
+  "version": "2.2.0",
+  "quick_mode": false,
+  "replications": 30,
+  "time_study": {
+    "observations": 600,
+    "tasks": 20,
+    "outliers": 7
+  },
+  "layout": {
+    "flow_links": 23.0,
+    "cross_station_links": 7.0,
+    "total_distance_m": 16.0,
+    "weighted_distance_m_per_shift": 768.0
+  },
+  "statistics": "paired replication mean, std and percentile bootstrap CI",
+  "limitations": [
+    "Coordinates remain a synthetic one-dimensional template unless replaced by a real layout CSV.",
+    "ECRS rates are assumptions and FPY is not causally improved.",
+    "Kanban/SMED remain calculators unless separately connected to simulation events."
+  ]
+}

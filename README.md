@@ -8,6 +8,8 @@ The scenario remains synthetic. The project demonstrates a method and an analysi
 
 > **v2.1.0 update:** closes the IE improvement loop by feeding ECRS time-saving assumptions back into simulation, adding standard-work load, layout coordinate and time-study import tables, and CI quick validation. See [`V2_1_UPGRADE.md`](V2_1_UPGRADE.md).
 
+> **v2.2.0 update:** adds validated time-study imports, coordinate-based material flow, conservative/base/aggressive ECRS sensitivity, paired bootstrap output, Docker support and v2.2 CI smoke runs. See [`V2_2_UPGRADE.md`](V2_2_UPGRADE.md).
+
 ## What the project answers
 
 - What is the customer takt time?

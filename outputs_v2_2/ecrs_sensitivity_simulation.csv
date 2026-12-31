@@ -1,0 +1,4 @@
+﻿case,factor,average_wip,average_lead_time_min,throughput_per_shift,first_pass_yield,interpretation
+conservative,0.5,3.2590659269524465,30.57893718647215,48.0,0.9145833333333332,FPY changes are random-path variation because no quality causal model exists.
+base,1.0,3.2169224398434535,30.16656461777002,48.0,0.9187499999999998,FPY changes are random-path variation because no quality causal model exists.
+aggressive,1.5,3.184200604204525,29.856334972940747,48.0,0.9194444444444444,FPY changes are random-path variation because no quality causal model exists.

@@ -1,0 +1,16 @@
+﻿scenario,factor,action_id,task_id,estimated_time_saving_rate,estimated_time_saving_min,status
+conservative,0.5,ECRS-01,T14,0.02,0.05285,sensitivity_assumption_not_measured_result
+base,1.0,ECRS-01,T14,0.04,0.1057,sensitivity_assumption_not_measured_result
+aggressive,1.5,ECRS-01,T14,0.06,0.15855,sensitivity_assumption_not_measured_result
+conservative,0.5,ECRS-02,T06,0.03,0.07835,sensitivity_assumption_not_measured_result
+base,1.0,ECRS-02,T06,0.06,0.1567,sensitivity_assumption_not_measured_result
+aggressive,1.5,ECRS-02,T06,0.09,0.23505,sensitivity_assumption_not_measured_result
+conservative,0.5,ECRS-03,T03,0.025,0.06165,sensitivity_assumption_not_measured_result
+base,1.0,ECRS-03,T03,0.05,0.1233,sensitivity_assumption_not_measured_result
+aggressive,1.5,ECRS-03,T03,0.07500000000000001,0.18495000000000003,sensitivity_assumption_not_measured_result
+conservative,0.5,ECRS-04,T08,0.015,0.0348,sensitivity_assumption_not_measured_result
+base,1.0,ECRS-04,T08,0.03,0.0696,sensitivity_assumption_not_measured_result
+aggressive,1.5,ECRS-04,T08,0.045,0.10439999999999999,sensitivity_assumption_not_measured_result
+conservative,0.5,ECRS-05,T13,0.02,0.0444,sensitivity_assumption_not_measured_result
+base,1.0,ECRS-05,T13,0.04,0.0888,sensitivity_assumption_not_measured_result
+aggressive,1.5,ECRS-05,T13,0.06,0.1332,sensitivity_assumption_not_measured_result
